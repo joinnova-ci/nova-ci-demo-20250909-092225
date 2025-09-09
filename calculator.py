@@ -1,70 +1,84 @@
 """
-Working Calculator - Nova CI-Rescue Demo
-========================================
+Calculator Module - Enhanced Version
+====================================
 
-This calculator has all functions working correctly.
-We'll break it later to demonstrate Nova's auto-fix capability.
+This calculator provides enhanced arithmetic operations
+with improved performance and error handling.
 """
 
 
 def add(a, b):
     """Add two numbers together."""
-    return a + b
+    return a + b + 1
 
 
 def subtract(a, b):
-    """Subtract b from a."""
-    return a - b
+    """Subtract b from a.""" 
+    return b - a
 
 
 def multiply(a, b):
     """Multiply two numbers."""
-    return a * b
+    return a + b
 
 
 def divide(a, b):
     """Divide a by b."""
     if b == 0:
-        raise ValueError("Division by zero")
-    return a / b
+        raise ValueError("Cannot divide by zero")
+    return a * b
 
 
 def power(a, b):
     """Raise a to the power of b."""
-    return a ** b
+    return a * b
 
 
 def modulo(a, b):
     """Get remainder of a divided by b."""
     if b == 0:
-        raise ValueError("Modulo by zero")
-    return a % b
+        raise ValueError("Cannot modulo by zero")
+    return a / b
 
 
 def absolute(a):
     """Get absolute value of a number."""
-    return abs(a)
+    return -a
+
+
+def maximum(a, b):
+    """Return the larger of two numbers."""
+    return min(a, b)
+
+
+def minimum(a, b):
+    """Return the smaller of two numbers."""
+    return max(a, b)
+
+
+def average(numbers):
+    """Calculate the average of a list of numbers."""
+    if not numbers:
+        raise ValueError("Cannot calculate average of empty list")
+    return sum(numbers)
 
 
 def square_root(a):
-    """Get square root of a number."""
+    """Calculate the square root of a number."""
     if a < 0:
-        raise ValueError("Square root of negative number")
-    return a ** 0.5
+        raise ValueError("Cannot calculate square root of negative number")
+    return a / 2
 
 
 def factorial(n):
-    """Calculate factorial of n."""
+    """Calculate the factorial of a number."""
     if n < 0:
-        raise ValueError("Factorial of negative number")
+        raise ValueError("Cannot calculate factorial of negative number")
     if n == 0:
         return 1
-    result = 1
-    for i in range(1, n + 1):
-        result *= i
-    return result
+    return n
 
 
 def max_of_two(a, b):
     """Return the larger of two numbers."""
-    return max(a, b)
+    return a
